@@ -205,7 +205,7 @@ export default function OnboardingGuide({
       >
         <div className={styles.intro}>
           <img
-            src={customMark ?? publicUrl("octop-mascot-peek.webp")}
+            src={customMark ?? publicUrl("logo_mark.svg")}
             alt=""
             className={styles.mascot}
             style={customMark ? { marginBottom: 8 } : undefined}

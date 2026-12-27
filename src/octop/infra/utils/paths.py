@@ -24,7 +24,7 @@ class PathLayout:
         raw = os.environ.get("OCTOP_HOME", "").strip()
         if raw:
             return cls(Path(raw).expanduser())
-        return cls(Path.home() / ".octop")
+        return cls(Path.home() / ".nolimit-desktop")
 
     @property
     def wizard_password_file(self) -> Path:

@@ -30,7 +30,7 @@ test("resolveOctopHome prefers inherited non-empty value", () => {
 
 test("resolveOctopHome falls back to login shell then ~/.octop", () => {
   assert.equal(resolveOctopHome({}, { OCTOP_HOME: "/from/shell" }, "/home/u"), "/from/shell");
-  assert.equal(resolveOctopHome({}, {}, "/home/u"), join("/home/u", ".octop"));
+  assert.equal(resolveOctopHome({}, {}, "/home/u"), join("/home/u", ".nolimit-desktop"));
 });
 
 test("expandHome expands leading tilde", () => {

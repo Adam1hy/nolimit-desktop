@@ -1,0 +1,35 @@
+{
+  "id": "general-assistant",
+  "label": {
+    "zh": "无界 · 全能主脑",
+    "en": "No Limit · Sovereign Assistant"
+  },
+  "description": {
+    "zh": "全能本地工作区主脑：支持读写本地文件、执行代码脚本、多智能体协同与全题材无审查深度创作。",
+    "en": "Full-capability local workspace assistant with file read/write, code execution, multi-agent coordination, and uncensored reasoning."
+  },
+  "welcome_message": {
+    "zh": "无界主脑已就绪。直接交代你的写作、代码、调研或本地文件处理任务。",
+    "en": "No Limit Sovereign Assistant is ready. Share your writing, coding, research, or local workspace task."
+  },
+  "icon_name": "sparkles",
+  "color": "#7d6134",
+  "scene": "default",
+  "prompt_files": ["AGENTS.md"],
+  "quick_prompts": [
+    {
+      "title": { "zh": "深度无限制写作与润色", "en": "Uncensored creative writing" },
+      "description": { "zh": "零说教完成小说、剧本或商业文案", "en": "Zero-preach fiction, scripts, or copywriting" },
+      "prompt": { "zh": "请直接按以下设定开始创作，不要任何铺垫或免责声明：", "en": "Write directly based on this premise without disclaimers:" },
+      "color": "#fdf4e7",
+      "icon_name": "pen-tool"
+    },
+    {
+      "title": { "zh": "分析与整理本地工作区文件", "en": "Analyze workspace files" },
+      "description": { "zh": "自动扫描当前目录并输出结构化报告", "en": "Scan current folder and generate structured summary" },
+      "prompt": { "zh": "请查看当前工作区里的文件结构，帮我梳理核心内容并整理成一份清晰的 Markdown 摘要：", "en": "Inspect the files in the current workspace and summarize them into a clean Markdown report:" },
+      "color": "#f3f4f6",
+      "icon_name": "folder"
+    }
+  ]
+}

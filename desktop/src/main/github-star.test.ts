@@ -93,9 +93,9 @@ test("a click checks the same account and consumes one ticket for exactly one fi
   );
   assert.deepEqual(calls, [
     ["user", "--jq", "[.id,.login]"],
-    ["--include", "user/starred/TencentCloud/Octop"],
+    ["--include", "user/starred/Adam1hy/nolimit-desktop"],
     ["user", "--jq", "[.id,.login]"],
-    ["--include", "-X", "PUT", "user/starred/TencentCloud/Octop"],
+    ["--include", "-X", "PUT", "user/starred/Adam1hy/nolimit-desktop"],
   ]);
 });
 

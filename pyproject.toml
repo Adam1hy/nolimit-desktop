@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "octop"
-version = "1.0.0"
+version = "1.0.1"
 description = "No Limit Desktop — private, uncensored multi-agent AI workspace for Windows & macOS"
 readme = "README.md"
 license = { text = "MIT" }

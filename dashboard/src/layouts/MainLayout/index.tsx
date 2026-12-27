@@ -236,12 +236,7 @@ export default function MainLayout() {
 
   const isChatRoute = isChatPath(currentPath);
   const [guideReadyFor, setGuideReadyFor] = useState<number | null>(null);
-  useGitHubStarInvite(
-    currentPath,
-    guideReadyFor,
-    isChatRoute &&
-      !(isMobile && (!collapsed || (!isMinimalLayout && chatSidebarOpen))),
-  );
+  useGitHubStarInvite(currentPath, guideReadyFor, false);
 
   useEffect(() => {
     document.documentElement.classList.toggle("octop-chat-open", isChatRoute);

@@ -14,7 +14,7 @@ export default function ThinkingBubble({
 }: ThinkingBubbleProps) {
   const customMark = brandMark(useBranding());
   const { t } = useTranslation();
-  const typingSrc = `${import.meta.env.BASE_URL}octop-mascot-type.webp`;
+  const typingSrc = `${import.meta.env.BASE_URL}logo_mark.svg`;
   const elapsed = useElapsedSince(startedAt);
 
   return (

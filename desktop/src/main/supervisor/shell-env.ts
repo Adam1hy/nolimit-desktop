@@ -33,7 +33,7 @@ export function resolveOctopHome(
   if (inherited) return expandHome(inherited, home);
   const shellValue = (loginShellEnv.OCTOP_HOME ?? "").trim();
   if (shellValue) return expandHome(shellValue, home);
-  return join(home, ".octop");
+  return join(home, ".nolimit-desktop");
 }
 
 /** Run ``$SHELL -ilc 'env -0'`` and parse NUL-delimited ``KEY=VALUE`` pairs. */

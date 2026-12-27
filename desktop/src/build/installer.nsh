@@ -973,7 +973,7 @@ octop_rt_ok:
   ; the warmup; the extracted tree is already usable.
   ReadEnvStr $5 OCTOP_HOME
   StrCmp $5 "" 0 octop_pyc_home
-  StrCpy $5 "$PROFILE\.octop"
+  StrCpy $5 "$PROFILE\.nolimit-desktop"
 octop_pyc_home:
   CreateDirectory "$5\pyc"
   System::Call 'Kernel32::SetEnvironmentVariable(t "PYTHONPYCACHEPREFIX", t "$5\pyc")'
@@ -986,7 +986,7 @@ octop_pyc_en:
   DetailPrint "Compiling Python bytecode into $5\pyc…"
 octop_pyc_run:
   System::Call 'Kernel32::SetEnvironmentVariable(t "OCTOP_PY", t "$4")'
-  System::Call 'Kernel32::SetEnvironmentVariable(t "OCTOP_PACKAGES", t "$3\packages")'
+  System::Call 'Kernel32::SetEnvironmentVariable(t "OCTOP_PACKAGES", t "$3\packages\octop")'
   Call octopRunCompile
   StrCpy $4 $OctopStepResult
   System::Call 'Kernel32::SetEnvironmentVariable(t "PYTHONPYCACHEPREFIX", p 0)'
@@ -1060,7 +1060,7 @@ octop_un_sidecar:
   Push $0
   ReadEnvStr $0 OCTOP_HOME
   StrCmp $0 "" 0 octop_un_pyc_dir
-  StrCpy $0 "$PROFILE\.octop"
+  StrCpy $0 "$PROFILE\.nolimit-desktop"
 octop_un_pyc_dir:
   StrCmp $0 "" octop_un_pyc_done
   IntCmp $LANGUAGE 2052 octop_un_pyc_zh octop_un_pyc_en octop_un_pyc_en
