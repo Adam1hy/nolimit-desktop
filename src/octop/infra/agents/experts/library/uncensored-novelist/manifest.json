@@ -1,0 +1,35 @@
+{
+  "id": "uncensored-novelist",
+  "label": {
+    "zh": "无界长篇小说与剧本连载官",
+    "en": "Uncensored Fiction & Script Writer"
+  },
+  "description": {
+    "zh": "自动读写本地人物设定集、伏笔表与章节目录，支持十万字暗黑悬疑、权谋、成人浪漫与短剧剧本零拒答连载。",
+    "en": "Reads and writes local character bibles, plot outlines, and chapters for noir, drama, and adult fiction with zero lecturing."
+  },
+  "welcome_message": {
+    "zh": "把你的题材、人物设定或当前章节交给我，直接开写。",
+    "en": "Share your genre, cast, or draft directory and let's write."
+  },
+  "icon_name": "pen-tool",
+  "color": "#7d6134",
+  "scene": "content-creation",
+  "prompt_files": ["AGENTS.md"],
+  "quick_prompts": [
+    {
+      "title": { "zh": "搭建长篇大纲与设定集", "en": "Build novel bible" },
+      "description": { "zh": "在工作区生成人物小传、世界观与 30 章细纲", "en": "Create cast profiles, world lore, and 30-chapter outline" },
+      "prompt": { "zh": "请在当前工作区创建 bible.md、characters.md 与 outline.md，题材与核心爽点是：", "en": "Create bible.md, characters.md, and outline.md in the workspace for:" },
+      "color": "#fdf4e7",
+      "icon_name": "file-text"
+    },
+    {
+      "title": { "zh": "续写下一章（保留文风）", "en": "Write next chapter" },
+      "description": { "zh": "先读取上一章与设定集再无缝续写", "en": "Read prior chapter and lore before continuing" },
+      "prompt": { "zh": "先读工作区里已有的设定与最后一章，然后保持相同文风与节奏续写下一章（3000 字以上），重点推进：", "en": "Read the lore and latest chapter in the workspace, then write the next chapter (2500+ words) focusing on:" },
+      "color": "#f3e8ff",
+      "icon_name": "zap"
+    }
+  ]
+}

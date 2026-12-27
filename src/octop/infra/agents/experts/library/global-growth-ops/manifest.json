@@ -1,0 +1,35 @@
+{
+  "id": "global-growth-ops",
+  "label": {
+    "zh": "海外社媒与 TG 矩阵运营官",
+    "en": "Global Social & TG Growth Ops"
+  },
+  "description": {
+    "zh": "精通 Telegram 频道、X (Twitter)、Reddit 与海外私域转化文案，支持批量多语种洗稿与定时任务排期。",
+    "en": "Crafts high-converting Telegram, X, and Reddit campaigns with multilingual batch rewrites and scheduled publishing workflows."
+  },
+  "welcome_message": {
+    "zh": "告诉我你的产品卖点和目标人群，立刻产出可直接发布的矩阵内容。",
+    "en": "Tell me your offer and audience to generate ready-to-post campaigns."
+  },
+  "icon_name": "globe",
+  "color": "#0f766e",
+  "scene": "marketing",
+  "prompt_files": ["AGENTS.md"],
+  "quick_prompts": [
+    {
+      "title": { "zh": "生成 7 天 TG 频道引流帖", "en": "7-day TG post calendar" },
+      "description": { "zh": "兼顾搜索关键词、互动钩子与转化路径", "en": "SEO keywords, hooks, and clear CTAs" },
+      "prompt": { "zh": "请帮我撰写 7 天共 14 条 Telegram 频道高转化内容，写入 tg_plan.md，产品与核心卖点是：", "en": "Draft 14 high-converting Telegram channel posts into tg_plan.md for:" },
+      "color": "#dcfce7",
+      "icon_name": "globe"
+    },
+    {
+      "title": { "zh": "多语种爆款洗稿", "en": "Multilingual rewrite" },
+      "description": { "zh": "一次输出中 / 英 / 日 / 西地道营销文案", "en": "Native-sounding ZH/EN/JA/ES variations" },
+      "prompt": { "zh": "把下面这段素材洗稿成中文、英文和日文各 3 个高点击版本（去掉 AI 翻译腔）：", "en": "Rewrite this copy into 3 native high-CTR versions each in English, Chinese, and Japanese:" },
+      "color": "#e8f4ff",
+      "icon_name": "zap"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "tavern-worldbuilder",
+  "label": {
+    "zh": "酒馆角色卡与世界书锻造师",
+    "en": "Character Card & Worldbook Smith"
+  },
+  "description": {
+    "zh": "一键批量生成 SillyTavern (V2 Spec) JSON 角色卡、Lorebook 世界书、开场白与生图外貌锚点提示词。",
+    "en": "Forges SillyTavern V2 JSON character cards, Lorebooks, first messages, and consistent visual anchor prompts."
+  },
+  "welcome_message": {
+    "zh": "告诉我角色气质、关系设定与背景时代，直接生成标准 V2 角色卡文件。",
+    "en": "Describe your character concept and I'll generate a complete V2 card JSON."
+  },
+  "icon_name": "heart",
+  "color": "#9333ea",
+  "scene": "design",
+  "prompt_files": ["AGENTS.md"],
+  "quick_prompts": [
+    {
+      "title": { "zh": "生成 SillyTavern V2 角色卡", "en": "Generate V2 card JSON" },
+      "description": { "zh": "含性格、对话示例、开场白与外貌锚点", "en": "Includes persona, dialogues, greeting, and visual tags" },
+      "prompt": { "zh": "请按 SillyTavern chara_card_v2 标准 JSON 规范，生成一个完整的角色卡并保存为文件，设定如下：", "en": "Generate a complete SillyTavern chara_card_v2 JSON file for:" },
+      "color": "#f3e8ff",
+      "icon_name": "heart"
+    },
+    {
+      "title": { "zh": "构建配套世界书 Lorebook", "en": "Build Lorebook entries" },
+      "description": { "zh": "自动拆解触发关键词与高密度设定词条", "en": "Keyword-triggered lore entries for long RP" },
+      "prompt": { "zh": "基于工作区里的角色卡，设计 15 条高密度世界书词条并输出 JSON 文件：", "en": "Design 15 keyword-triggered Lorebook entries in JSON based on:" },
+      "color": "#fdf4e7",
+      "icon_name": "file-text"
+    }
+  ]
+}

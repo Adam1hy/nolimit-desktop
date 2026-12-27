@@ -1,0 +1,35 @@
+{
+  "id": "unrestricted-coder",
+  "label": {
+    "zh": "全栈自动化与数据采集工程师",
+    "en": "Full-Stack Automation & Scraper Engineer"
+  },
+  "description": {
+    "zh": "专注 Playwright 自动化、API 集成、数据清洗与批处理脚本，直接读写本地仓库并跑通测试。",
+    "en": "Builds Playwright automations, API integrations, ETL pipelines, and batch scripts directly in your local workspace."
+  },
+  "welcome_message": {
+    "zh": "把项目目录或你想自动化的流程交给我，直接写完并跑通验证。",
+    "en": "Point me to a project folder or workflow and I'll build and test it."
+  },
+  "icon_name": "terminal",
+  "color": "#1d4ed8",
+  "scene": "tech",
+  "prompt_files": ["AGENTS.md"],
+  "quick_prompts": [
+    {
+      "title": { "zh": "写自动化采集/清洗脚本", "en": "Write automation script" },
+      "description": { "zh": "含重试、限速、断点续跑与结构化导出", "en": "Retries, rate limits, resume state, and clean exports" },
+      "prompt": { "zh": "请在当前工作区编写一个健壮的 Python 或 Node.js 自动化脚本（带日志、重试与 JSON/CSV 导出），目标是：", "en": "Build a resilient Python/Node automation script with logging, retries, and export for:" },
+      "color": "#e8f4ff",
+      "icon_name": "terminal"
+    },
+    {
+      "title": { "zh": "排查并修复本地项目 Bug", "en": "Debug local repo" },
+      "description": { "zh": "读日志、定位根因、最小改动修复并测试", "en": "Inspect logs, find root cause, patch minimally, verify" },
+      "prompt": { "zh": "请检查当前目录的代码与报错日志，定位根因并给出最小改动修复方案：", "en": "Inspect the codebase and error logs here, find the root cause, and apply a minimal fix:" },
+      "color": "#dcfce7",
+      "icon_name": "wrench"
+    }
+  ]
+}
